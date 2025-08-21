@@ -1,0 +1,6 @@
+@EcommerceAnalisysAPI_HostAddress = http://localhost:5118
+
+GET {{EcommerceAnalisysAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
